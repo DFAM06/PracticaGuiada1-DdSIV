@@ -1,0 +1,90 @@
+.container{
+    display: grid;
+
+    /*grid-template-columns: 100px 100px 100px;
+    grid-template-rows: 100px 100px 100px;*/
+
+    /*grid-template-columns: 1fr 1fr 1fr;*/
+    /*grid-template-rows: 1fr 1fr;*/
+
+    /*grid-template-columns: minmax(20px, 1fr) 2fr 1fr;*/
+
+    /*grid-template-columns: repeat(5, minmax(9, 1fr));*/
+
+    /*grid-template-columns: minmax(20px, 1fr) repeat(2, 2fr);*/
+    
+    /*grid-auto-flow: column;*/
+
+    /*grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));*/
+
+    /*gap: 10px;*/
+
+    /*---------------------------------------------------------------------------------*/
+
+    grid-template-columns: 50px 50px 50px 50px;
+
+    grid-template-rows: auto;
+
+    grid-template-areas:
+        "header header header header"
+        "main main . sidebar"
+        "footer footer footer footer";
+}
+
+.containercaso1{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 10px;
+}
+
+.containercaso2{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.header{
+    grid-area: header;
+    background-color: rgb(255, 0, 0);
+}
+
+.sidebar{
+    grid-area: sidebar;
+    background-color: rgb(0, 255, 0);
+}
+
+.main{
+    grid-area: main;
+    background-color: rgb(255, 145, 0);
+}
+
+.footer{
+    grid-area: footer;
+    background-color: rgb(0, 0, 255);
+}
+
+.item1{
+    background-color: rgb(255, 0, 0);
+    border-width: 2.5px;
+    border-style: solid;
+    border-color: blue;
+}
+
+.item2{
+    background-color: rgb(0, 255, 0);
+}
+
+.item3{
+    background-color: rgb(0, 0, 255);
+    border-width: 2.5px;
+    border-style: solid;
+    border-color: rgb(255, 0, 0);
+}
+
+.item4{
+    background-color: aqua;
+}
+
+.item5{
+    background-color: rgb(255, 0, 230);
+}
